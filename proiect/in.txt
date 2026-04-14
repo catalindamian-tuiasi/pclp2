@@ -1,0 +1,20 @@
+19
+Bogdan	Ivan	6111	9	7	2001	8.95	9.12
+Andreea	Isac	6113	20	5	2003	9.00	7.70
+Cristian	Agape	6105	1	10	2002	8.62	9.19
+Ioana	Bodon	6111	13	2	2005	8.62	7.37
+Bogdan	Rata	6106	1	12	1999	7.89	7.71
+Dana	Badarau	6103	6	10	2004	8.14	6.50
+Tudor	Olimp	6103	10	6	2000	6.05	6.11
+Dana	Ghius	6108	6	5	2003	6.55	7.99
+Cristian	Dubala	6106	9	2	2001	7.90	6.23
+Marta	Ferent	6111	25	1	2001	6.63	9.02
+Francesca	Uscatu	6106	22	1	2004	8.49	7.68
+George	Malaimare	6105	6	2	1995	6.59	9.17
+Ciprian	Tudosa	6112	21	10	1995	8.47	9.63
+Adam	Binezis	6106	5	3	2004	6.00	8.16
+Carlo	Adam	6108	21	12	1999	6.70	5.92
+Marian	Tintila	6103	16	8	1997	7.73	9.11
+Claudia	Cotet	6103	16	2	1997	5.20	5.05
+Ion	Gimiga	6107	20	10	2003	9.97	8.71
+Vlad	Spinu	6110	15	9	1998	9.53	8.75
